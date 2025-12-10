@@ -46,7 +46,7 @@ voting-system/
 ├── secret.key           # Encryption key (created automatically)
 ├── README.md            # This file
 └── pyvenv.cfg          # Virtual environment configuration
-本回答由 AI 產生，內容僅供參考，請仔細辨別。
+
 please just help me to generate the instructions for how to use this system and include some library / function installation
 Online Voting System - Installation & Usage Guide
 📦 Required Libraries Installation
